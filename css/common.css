@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fafafa;
+  color: #212121;
+  line-height: 1.5;
+  display: flex;
+  justify-content: center;
+}
+
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#categories {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 440px;
+}
+
+
+.item {
+  background-color: #f6f6fe;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(46, 47, 66, 0.08);
+}
+
+
+.item h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #2e2f42;
+}
+
+
+.item ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+.item ul li {
+  border: 1px solid #808080;
+  border-radius: 4px;
+  padding: 8px 12px;
+  background-color: #f6f6fe;
+  color: #2e2f42;
+  font-size: 16px;
+  line-height: 1.5;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.item ul li:hover {
+  background-color: #f0f0ff;
+  transform: scale(1.01);
+}
+
+
+
+
+
+.gallery {
+  padding: 40px;
+  color: #2e2f42;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 1200px;
+}
+
+.gallery-item {
+  flex: 1 1 calc(33.333% - 24px);
+  max-width: 360px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(46, 47, 66, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(46, 47, 66, 0.25);
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+a {
+  color: #4a4aff;
+  text-decoration: none;
+  margin-bottom: 24px;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+
+a:hover {
+  color: #2e2f42;
+}
+
+
+#name-input {
+  width: 280px;
+  font-size: 16px;
+  padding: 10px 14px;
+  border: 1px solid #808080;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background-color: #fff;
+  color: #2e2f42;
+  margin-bottom: 20px; 
+  display: block;
+}
+
+
+#name-input:focus {
+  border-color: #4a4aff;
+  box-shadow: 0 0 4px rgba(74, 74, 255, 0.3);
+}
+
+
+h1 {
+  font-weight: 600;
+  font-size: 28px;
+  margin: 0;
+  text-align: center;
+}
+
+
+#name-output {
+  font-weight: 700;
+  color: #4a4aff;
+}
+
+
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+
+  max-width: 360px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  color: #2E2F42;
+}
+
+
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 500;
+  color: #2E2F42;
+}
+
+
+.login-form input {
+  margin-top: 6px;
+  padding: 10px 14px;
+  border: 1px solid #808080;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #808080;
+  background-color: #FFFFFF;
+  outline: none;
+  width: 100%;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.login-form input:focus {
+  border-color: #4a4aff;
+  box-shadow: 0 0 4px rgba(74, 74, 255, 0.3);
+}
+
+
+.login-form button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a4aff;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+
+.login-form button:hover {
+  background-color: #808080;
+  transform: scale(1.02);
+}
+
+
+a {
+  color: #4a4aff;
+  text-decoration: none;
+  margin-bottom: 24px;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #2E2F42;
+}
+
+
+
+.widget {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+
+  max-width: 345px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  color: #2E2F42;
+}
+
+
+.widget p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+  margin: 0;
+}
+
+
+.color {
+  font-weight: 700;
+  color: #4a4aff;
+}
+
+
+.change-color {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a4aff;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+
+.change-color:hover {
+  background-color: #2E2F42;
+  transform: scale(1.02);
+}
